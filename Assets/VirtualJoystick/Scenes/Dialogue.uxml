@@ -4,6 +4,6 @@
         <ui:Button text="log" style="-unity-text-align: middle-left;"/>
     </ui:VisualElement>
     <ui:VisualElement name="box" style="flex-grow: 1; background-color: rgba(0, 167, 255, 0.42); width: 100%; height: 30%; max-height: 25%; align-self: center;">
-        <ui:Label text="Hello!!!" name="text" authoring-id="1973154944"/>
+        <ui:Label text="Hello!!!" name="text" authoring-id="1973154944" style="font-size: 30px;"/>
     </ui:VisualElement>
 </ui:UXML>
